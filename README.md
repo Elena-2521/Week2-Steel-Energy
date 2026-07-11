@@ -10,9 +10,9 @@ plant, engineers new features, and trains/evaluates baseline regression models t
 
 The project is split into two notebooks:
 
-| Notebook | Purpose |
-|---|---|
-| `week2_eda.ipynb` | Deep exploratory data analysis, data-quality fixes, and feature engineering |
+| Notebook                      | Purpose                                                                                   |
+| ----------------------------- | ----------------------------------------------------------------------------------------- |
+| `week2_eda.ipynb`             | Deep exploratory data analysis, data-quality fixes, and feature engineering               |
 | `week2_baseline_models.ipynb` | Encoding, train/test split, training 4 regression models, evaluation, and model selection |
 
 **Target variable:** `Usage_kWh` — electricity usage per 15-minute interval.
@@ -26,19 +26,19 @@ The project is split into two notebooks:
   (365 days × 96 intervals/day).
 - **File used:** `data/Steel_industry_data.csv`
 
-| Column | Description |
-|---|---|
-| `date` | Timestamp of the reading (`DD/MM/YYYY HH:MM`) |
-| `Usage_kWh` | Industry energy consumption (target variable) |
-| `Lagging_Current_Reactive.Power_kVarh` | Lagging reactive power |
-| `Leading_Current_Reactive_Power_kVarh` | Leading reactive power |
-| `CO2(tCO2)` | CO₂ emissions |
-| `Lagging_Current_Power_Factor` | Lagging power factor (%) |
-| `Leading_Current_Power_Factor` | Leading power factor (%) |
-| `NSM` | Number of Seconds from Midnight (time of day in seconds) |
-| `WeekStatus` | Weekday / Weekend |
-| `Day_of_week` | Day name |
-| `Load_Type` | Light_Load / Medium_Load / Maximum_Load |
+| Column                                 | Description                                              |
+| -------------------------------------- | -------------------------------------------------------- |
+| `date`                                 | Timestamp of the reading (`DD/MM/YYYY HH:MM`)            |
+| `Usage_kWh`                            | Industry energy consumption (target variable)            |
+| `Lagging_Current_Reactive.Power_kVarh` | Lagging reactive power                                   |
+| `Leading_Current_Reactive_Power_kVarh` | Leading reactive power                                   |
+| `CO2(tCO2)`                            | CO₂ emissions                                            |
+| `Lagging_Current_Power_Factor`         | Lagging power factor (%)                                 |
+| `Leading_Current_Power_Factor`         | Leading power factor (%)                                 |
+| `NSM`                                  | Number of Seconds from Midnight (time of day in seconds) |
+| `WeekStatus`                           | Weekday / Weekend                                        |
+| `Day_of_week`                          | Day name                                                 |
+| `Load_Type`                            | Light_Load / Medium_Load / Maximum_Load                  |
 
 ## 3. Environment Setup
 
@@ -124,12 +124,12 @@ that `week2_baseline_models.ipynb` loads directly, so run them in that order.
 
 ## 7. Results
 
-| Model | MAE | RMSE | R² | 5-fold CV RMSE |
-|---|---|---|---|---|
-| Linear Regression | 2.6134 | 4.1405 | 0.9849 | 4.6082 |
-| Ridge Regression | 2.6111 | 4.1402 | 0.9849 | 4.6062 |
-| Decision Tree | 0.5599 | 1.6508 | 0.9976 | 2.5933 |
-| **Random Forest** | **0.3559** | **1.0479** | **0.9990** | **2.2078** |
+| Model             | MAE        | RMSE       | R²         | 5-fold CV RMSE |
+| ----------------- | ---------- | ---------- | ---------- | -------------- |
+| Linear Regression | 2.6134     | 4.1405     | 0.9849     | 4.6082         |
+| Ridge Regression  | 2.6111     | 4.1402     | 0.9849     | 4.6062         |
+| Decision Tree     | 0.5599     | 1.6508     | 0.9976     | 2.5933         |
+| **Random Forest** | **0.3559** | **1.0479** | **0.9990** | **2.2078**     |
 
 **Test RMSE comparison:**
 ![RMSE comparison](data/rmse_comparison.png)
@@ -155,13 +155,13 @@ model carried forward** as the Week 2 baseline.
 ├── data/
 │   ├── Steel_industry_data.csv                    # raw dataset
 │   ├── Steel_industry_data_engineered.csv         # saved by week2_eda.ipynb, used by week2_baseline_models.ipynb
-│   ├── usage_kwh_distribution.png                 # screenshot — add your own
-│   ├── boxplot_outliers.png                       # screenshot — add your own
-│   ├── correlation_heatmap.png                    # screenshot — add your own
-│   ├── avg_by_loadtype.png                        # screenshot — add your own
-│   ├── avg_by_hour.png                            # screenshot — add your own
-│   ├── rmse_comparison.png                        # screenshot — add your own
-│   └── predicted_vs_actual.png                    # screenshot — add your own
+│   ├── usage_kwh_distribution.png                 # screenshot
+│   ├── boxplot_outliers.png                       # screenshot
+│   ├── correlation_heatmap.png                    # screenshot
+│   ├── avg_by_loadtype.png                        # screenshot
+│   ├── avg_by_hour.png                            # screenshot
+│   ├── rmse_comparison.png                        # screenshot
+│   └── predicted_vs_actual.png                    # screenshot
 ├── week2_eda.ipynb
 ├── week2_baseline_models.ipynb
 ├── README.md
